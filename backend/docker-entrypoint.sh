@@ -1,0 +1,7 @@
+#!/bin/sh
+set -e
+
+php database/migrate.php
+php database/seed.php
+
+exec apache2-foreground
