@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php" colors="true">
+  <testsuites>
+    <testsuite name="Core PHP Task Manager">
+      <file>tests/TaskPolicyTest.php</file>
+      <file>tests/PasswordHashTest.php</file>
+    </testsuite>
+  </testsuites>
+</phpunit>

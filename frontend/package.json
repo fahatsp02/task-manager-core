@@ -1,0 +1,23 @@
+{
+  "name": "task-manager-react",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\" index.html vite.config.js package.json .prettierrc"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.109.0",
+    "axios": "^1.7.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "prettier": "^3.10.3",
+    "vite": "^6.0.7"
+  }
+}
